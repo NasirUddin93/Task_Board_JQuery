@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Drag & Drop Task Board (jQuery UI)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- jQuery + jQuery UI (CDN) -->
+  <link
+    rel="stylesheet"
+    href="https://code.jquery.com/ui/1.13.3/themes/base/jquery-ui.css"
+  />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.3/jquery-ui.min.js"></script>
+
+  <!-- App styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Drag & Drop Task Board</h1>
+    <p class="sub">Move cards between <strong>To&nbsp;Do</strong> and <strong>Done</strong>.</p>
+  </header>
+
+  <main class="board" id="board">
+    <!-- Column: To Do -->
+    <section class="col">
+      <h2 class="col-title">To Do</h2>
+      <div class="dropzone" id="todo">
+        <div class="card" tabindex="0">
+          📝 Write project outline
+        </div>
+        <div class="card" tabindex="0">
+          🧪 Set up test environment
+        </div>
+        <div class="card" tabindex="0">
+          🎨 Choose color palette
+        </div>
+      </div>
+    </section>
+
+    <!-- Column: Done -->
+    <section class="col">
+      <h2 class="col-title">Done</h2>
+      <div class="dropzone" id="done">
+        <div class="card" tabindex="0">
+          ✅ Create repo
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <button id="reset">Reset Board</button>
+  </footer>
+
+  <!-- App logic -->
+  <script src="script.js"></script>
+</body>
+</html>
